@@ -1,6 +1,6 @@
 # Kiya Yilma | Personal Website
 
-A six-page personal portfolio website built with **pure HTML5**, with no CSS and no JavaScript. It was created as a university web development lab project and shows semantic markup, multimedia embedding, tables, and validated forms.
+A six-page personal portfolio website built with **HTML5** and styled with one external stylesheet (`style.css`). It has no JavaScript. It was created as a university web development lab project and shows semantic markup, multimedia embedding, tables, and validated forms.
 
 ---
 
@@ -81,6 +81,7 @@ my-website/
 ├── projects.html       # Projects & Achievements
 ├── media.html          # Media & Interests
 ├── contact.html        # Contact Me
+├── style.css           # Shared stylesheet (all six pages)
 ├── README.md           # Project documentation
 │
 ├── images/
@@ -154,7 +155,7 @@ my-website/
 
 ## Roadmap
 
-- [ ] Add CSS for styling and a responsive layout
+- [x] Add CSS for styling and a responsive layout
 - [ ] Add JavaScript for interactivity
 - [ ] Connect the contact form to a backend or form service
 - [ ] Deploy to the cloud (AWS S3 static hosting)

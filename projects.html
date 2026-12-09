@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects & Achievements | Kiya Yilma</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -21,7 +22,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Me</a></li>
             <li><a href="skills.html">Skills & Education</a></li>
-            <li><a href="projects.html">Projects & Achievements</a></li>
+            <li><a href="projects.html" aria-current="page">Projects & Achievements</a></li>
             <li><a href="media.html">My Media & Interests</a></li>
             <li><a href="contact.html">Contact Me</a></li>
         </ul>
@@ -29,12 +30,13 @@
 
     <hr>
 
-    <main>
+    <main id="main-content">
         <section>
             <h2>Featured Projects</h2>
-            
+            <div class="card-grid">
+            <article class="card">
             <figure>
-                <img src="images/project1.jpg" alt="Screenshot of my first web page project" width="400">
+                <img src="images/project1.png" alt="Screenshot of my first web page project" width="400">
                 <figcaption><strong>Project 1: My First Web Page</strong> - My first attempt at building a web page with HTML.</figcaption>
             </figure>
             <p>This project helped me understand how HTML structures headings, paragraphs, links, and images.</p>
@@ -44,10 +46,11 @@
                 <li>Using headings and paragraphs</li>
                 <li>Adding links and images</li>
             </ul>
-            <hr>
+            </article>
 
+            <article class="card">
             <figure>
-                <img src="images/project2.jpg" alt="Screenshot of my personal portfolio website" width="400">
+                <img src="images/project2.png" alt="Screenshot of my personal portfolio website" width="400">
                 <figcaption><strong>Project 2: Personal Portfolio Website</strong> - A website documenting my learning and development.</figcaption>
             </figure>
             <p>This website brings together my background, skills, projects, interests, and contact information.</p>
@@ -66,6 +69,8 @@
                     </ul>
                 </li>
             </ol>
+            </article>
+            </div>
         </section>
 
         <hr>
